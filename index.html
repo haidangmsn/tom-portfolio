@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tom (灯台) — Illustration · Game Art · Graphic Design</title>
+<link rel="icon" href="img/logo.png">
+<meta name="claude:search" content="Trang portfolio của một họa sĩ minh họa ở Hà Nội. Thanh điều hướng có logo bên trái và các mục Illustration, Game Art, Graphic Design, About Me bên phải. Lưới thumbnail tĩnh, mặc định hiện các dự án mới nhất, bấm vào để xem chi tiết. Hai ngôn ngữ Việt và Anh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4efe6;--ink:#1b1714;--mute:#6f655b;--line:#d9d0c1;--accent:#a8341f;--max:1320px;--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;z-index:20}
+.skip:focus{left:8px}
+
+header.nav{position:sticky;top:0;z-index:10;background:rgba(244,239,230,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:var(--max);margin:0 auto;padding:14px var(--pad);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:block;line-height:0;text-decoration:none}
+.logo img{height:46px;width:auto;display:block}
+nav ul{display:flex;gap:clamp(14px,2.6vw,36px);list-style:none;margin:0;padding:0;align-items:center}
+nav a{font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:8px 2px;border-bottom:2px solid transparent;white-space:nowrap}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current="page"]{border-color:var(--accent)}
+.lang{font:500 12px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.12em;background:none;border:1px solid var(--line);padding:7px 9px;border-radius:2px;color:var(--mute);cursor:pointer}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+
+main{max-width:var(--max);margin:0 auto;padding:clamp(28px,5vw,64px) var(--pad) 80px;min-height:70vh}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:32px}
+h1{font:500 clamp(30px,4.4vw,52px)/1.1 "Playfair Display",serif;margin:0;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0;font-size:15px}
+
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:clamp(22px,3vw,40px) clamp(16px,2.4vw,32px)}
+.card a{display:block;text-decoration:none}
+.thumb{aspect-ratio:4/5;background:#e6dfd2;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.card h2{font:500 22px/1.25 "Playfair Display",serif;margin:14px 0 2px}
+.meta{margin:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.card a:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.empty{border:1px dashed var(--line);padding:48px 24px;text-align:center;color:var(--mute);max-width:560px}
+
+.back{display:inline-block;margin-bottom:26px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--mute)}
+.back:hover{color:var(--ink)}
+.proj-head{margin-bottom:36px}
+.proj-head p{margin:0;color:#3b342d;max-width:60ch}
+.facts{margin:18px 0 0;padding:0;list-style:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.shots{display:grid;gap:clamp(14px,2vw,28px)}
+.shots img{width:100%;background:#e6dfd2}
+.onb{margin:34px 0 0}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:14px}
+.pn a{text-decoration:none}
+.pn a:hover{text-decoration:underline}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,96px)}
+.about h1{margin-bottom:22px}
+.about p{margin:0 0 16px;max-width:58ch}
+.about h3{font:500 12px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.list{list-style:none;margin:0 0 30px;padding:0}
+.list li{padding:9px 0;border-bottom:1px solid var(--line)}
+.btn{display:inline-block;margin-top:6px;padding:12px 22px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.btn:hover{background:var(--accent)}
+
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer div{max-width:var(--max);margin:0 auto;padding:22px var(--pad);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:760px){
+ .nav-in{flex-wrap:wrap;gap:10px 16px}
+ nav{width:100%;overflow-x:auto}
+ nav ul{gap:18px}
+ .about{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip">Bỏ qua điều hướng</a>
+<header class="nav">
+ <div class="nav-in">
+  <a class="logo" href="#work" aria-label="Tom — trang chủ"><img src="img/logo.png" alt="Tom (灯台)" width="56" height="46"></a>
+  <nav aria-label="Chính">
+   <ul>
+    <li><a href="#illustration" data-r="illustration">Illustration</a></li>
+    <li><a href="#game-art" data-r="game-art">Game Art</a></li>
+    <li><a href="#graphic-design" data-r="graphic-design">Graphic Design</a></li>
+    <li><a href="#about" data-r="about" data-i="about">About Me</a></li>
+    <li><button class="lang" id="lang" type="button" aria-label="Ngôn ngữ / Language">EN</button></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer><div><span>© 2026 Tom (灯台)</span><span data-i="foot">Hà Nội, Việt Nam</span></div></footer>
+
+<script>
+const T={
+ vi:{skip:"Bỏ qua điều hướng",about:"About Me",foot:"Hà Nội, Việt Nam",
+  recent:"Dự án gần đây",recentSub:"Những công việc mới nhất",
+  illustration:"Illustration",gameart:"Game Art",graphic:"Graphic Design",
+  empty:"Mục này sẽ sớm có tác phẩm.",back:"← Tất cả dự án",prev:"← Dự án trước",next:"Dự án sau →",
+  cat:"Hạng mục",year:"Năm",
+  aboutT:"Xin chào, mình là Tom",
+  p1:"Mình là họa sĩ minh họa ở Hà Nội, tốt nghiệp Đại học Mỹ thuật Việt Nam. Mình làm thiết kế đồ họa ở agency khoảng bốn năm rồi chuyển sang làm minh họa tự do.",
+  p2:"Mình thích vẻ đẹp truyền thống và đưa các đề tài văn hóa vào phong cách đồ họa, minh họa hiện đại: bao bì Tết, bìa sách, minh họa hoạt hình, game art và thiệp.",
+  work:"Nhận làm",workL:["Minh họa (sách, bao bì, thiệp, editorial)","Game art","Thiết kế đồ họa, infographic"],
+  find:"Tìm mình",behance:"Xem thêm trên Behance",onB:"Xem đầy đủ dự án trên Behance →",
+  note:"Bạn có dự án? Nhắn mình qua Behance để trao đổi trước khi báo giá."},
+ en:{skip:"Skip navigation",about:"About Me",foot:"Hanoi, Vietnam",
+  recent:"Recent work",recentSub:"The latest projects",
+  illustration:"Illustration",gameart:"Game Art",graphic:"Graphic Design",
+  empty:"Work for this section is coming soon.",back:"← All projects",prev:"← Previous",next:"Next →",
+  cat:"Category",year:"Year",
+  aboutT:"Hi, I'm Tom",
+  p1:"I'm an illustrator based in Hanoi and a graduate of the Vietnam University of Fine Art. I worked as a graphic designer at agencies for about four years before going freelance as an illustrator.",
+  p2:"I love traditional beauty and bring cultural themes into modern graphic and illustration styles: Tet packaging, book covers, animation illustration, game art and invitations.",
+  work:"Available for",workL:["Illustration (books, packaging, invitations, editorial)","Game art","Graphic design, infographics"],
+  find:"Find me",behance:"See more on Behance",onB:"View the full project on Behance →",
+  note:"Have a project? Message me on Behance and we'll talk before any quote."}
+};
+// Add new work here. cats: illustration | game-art | graphic-design. date: YYYY-MM (newest first on the home page)
+const WORKS=[
+ {id:"wedding-invitation",date:"2026-10-01",cats:["illustration"],title:{vi:"Wedding Invitation",en:"Wedding Invitation"},
+  thumb:"img/wedding-thumb.jpg",
+  desc:{vi:"Thiệp cưới minh họa theo tinh thần tranh dân gian: cặp đôi trên mâm xôi, lồng đèn song hỷ, pháo và hoa văn viền, in hai màu nâu đỏ trên giấy hồng.",
+        en:"An illustrated wedding invitation in the spirit of folk prints: the couple, double-happiness lanterns, firecrackers and a patterned border, in brick red on pink paper."},
+  alt:{vi:"Thiệp cưới minh họa: cặp đôi và lồng đèn song hỷ",en:"Illustrated wedding invitation: couple and double-happiness lanterns"},
+  shots:["img/wedding-0.jpg","img/wedding-1.jpg","img/wedding-2.jpg","img/wedding-3.jpg"]},
+ {id:"greedy-cave",date:"2026-06-28",cats:["game-art","illustration"],title:{vi:"The Greedy Cave II",en:"The Greedy Cave II"},
+  thumb:"img/greedy-cave-thumb.jpg",
+  desc:{vi:"Game art cho The Greedy Cave II: logo, nhóm nhân vật (chiến binh lùn, cây nấm, chiến binh đầu bò, cua giáp) và bối cảnh ngôi làng mùa thu. Dự án đang được thực hiện.",
+        en:"Game art for The Greedy Cave II: the logo, a cast of characters (a dwarf warrior, a mushroom, a bull-headed fighter, an armoured crab) and an autumn village environment. The project is still in progress."},
+  alt:{vi:"Logo và nhân vật game The Greedy Cave II",en:"The Greedy Cave II logo and game characters"},
+  shots:["img/greedy-cave-0.jpg","img/greedy-cave-1.jpg","img/greedy-cave-2.jpg"],link:"https://www.behance.net/gallery/251839835/THE-GREEDY-CAVE-II-GAME-ART"},
+ {id:"welcome-band",date:"2025-05-16",cats:["illustration"],title:{vi:"Welcome to the Band",en:"Welcome to the Band"},
+  thumb:"img/welcome-band-thumb.jpg",
+  desc:{vi:"Minh họa nhân vật kỹ thuật số bằng Photoshop: bữa tiệc quanh chiếc bàn tròn, ánh đèn đỏ ấm và những nhân vật kỳ lạ trong màn sương xanh.",
+        en:"A digital character illustration made in Photoshop: a feast around a round table under warm red light, with odd characters in a green mist."},
+  alt:{vi:"Nhân vật quanh bàn tiệc, ông già đàn nguyệt bên phải",en:"Characters around a banquet table, an old lute player on the right"},
+  shots:["img/welcome-band-0.jpg"],link:"https://www.behance.net/gallery/226039897/Welcome-to-the-Band"},
+ {id:"little-peace-2",date:"2025-05-16",cats:["illustration"],title:{vi:"Little Peace 2",en:"Little Peace 2"},
+  thumb:"img/little-peace-2-thumb.jpg",
+  desc:{vi:"Minh họa nội thất phong cách anime: góc phòng ấm áp với bàn kotatsu, bếp nhỏ và cửa lùa gỗ.",
+        en:"An anime-style interior illustration: a warm room with a kotatsu table, a small kitchen and wooden sliding doors."},
+  alt:{vi:"Căn phòng với bàn kotatsu",en:"Room with a kotatsu table"},
+  shots:["img/little-peace-2-0.jpg"],link:"https://www.behance.net/gallery/226040243/Little-Peace-2"},
+ {id:"little-peace-1",date:"2025-05-16",cats:["illustration"],title:{vi:"Little Peace 1",en:"Little Peace 1"},
+  thumb:"img/little-peace-1-thumb.jpg",
+  desc:{vi:"Minh họa bối cảnh phong cách anime: ngôi nhà mái tranh trong khu vườn nắng, đường đá và hoa dại.",
+        en:"An anime-style background illustration: a thatched-roof house in a sunny garden with a stone path and wildflowers."},
+  alt:{vi:"Ngôi nhà mái tranh trong khu vườn",en:"Thatched house in a garden"},
+  shots:["img/little-peace-1-0.jpg"],link:"https://www.behance.net/gallery/226039513/Little-Peace-1"},
+ {id:"sunset-bay",date:"2025-04-04",cats:["illustration"],title:{vi:"Sun set at bay – Journey",en:"Sun set at bay – Journey"},
+  thumb:"img/sunset-bay-thumb.jpg",
+  desc:{vi:"Minh họa môi trường hoàng hôn trên vịnh: tòa tháp trắng bên bến cảng, những chiếc thuyền buồm và ánh sáng cam phủ lên mặt nước.",
+        en:"An environment illustration of a bay at sunset: a white tower by the harbour, sailing boats and orange light on the water."},
+  alt:{vi:"Hoàng hôn trên vịnh với tháp trắng và thuyền buồm",en:"Bay at sunset with a white tower and sailing boats"},
+  shots:["img/sunset-bay-0.jpg"],link:"https://www.behance.net/gallery/222915115/Sun-set-at-bay-Journey"},
+ {id:"ganh-xuan",date:"2024-09-03",cats:["illustration","graphic-design"],title:{vi:"Gánh Xuân – Hộp quà Tết 2023",en:"Gánh Xuân – 2023 New Year Gift Box"},
+  thumb:"img/ganh-xuan-thumb.jpg",
+  desc:{vi:"Gánh xuân gắn với hình ảnh quang gánh đầy sản vật mùa xuân. Hộp quà năm Quý Mão vẽ những chú mèo gánh hoa quả, bánh trái, câu đối đỏ, gửi gắm một năm mới bình an, may mắn, thành công. Minh họa và thiết kế bao bì.",
+        en:"A gánh xuân is the shoulder pole piled with spring offerings. This Year of the Cat gift box shows cats carrying fruit, cakes and red couplets, wishing for a peaceful, lucky and successful new year. Illustration and packaging design."},
+  alt:{vi:"Hộp quà Tết Gánh Xuân với các hộp nhỏ minh họa mèo",en:"Gánh Xuân Tet gift box with cat-illustrated small boxes"},
+  shots:["img/ganh-xuan-0.jpg"],link:"https://www.behance.net/gallery/156753935/Ganh-Xuan-Year-of-the-Cat-2023-Gift-Packaging"},
+ {id:"tale-judge",date:"2022-11-06",cats:["illustration"],title:{vi:"Phán sự đền Tản Viên",en:"The Tale of the Judge in Tan Vien Temple"},
+  thumb:"img/tale-judge-thumb.jpg",
+  desc:{vi:"Minh họa cho series hoạt hình giáo dục chuyển thể truyền thuyết Tản Viên từ phán sự lục trong Truyền kỳ mạn lục của Nguyễn Dữ (thế kỷ 16). Làm bằng Photoshop.",
+        en:"Illustrations for an educational animated series based on the legend The Tale of the Judge of Tản Viên Temple from Nguyễn Dữ\'s Truyền kỳ mạn lục (16th century). Made in Photoshop."},
+  alt:{vi:"Diêm vương ngồi giữa hai quỷ dạ xoa trong điện âm phủ",en:"The King of Hell between two yaksha ghosts in the underworld hall"},
+  shots:["img/tale-judge-0.jpg"],link:"https://www.behance.net/gallery/156448789/The-Tale-of-the-Judge-in-Tan-Vien-Temple"},
+ {id:"trieu-phuc",date:"2022-11-01",cats:["illustration","graphic-design"],title:{vi:"Triều phục",en:"Triều phục"},
+  thumb:"img/trieu-phuc-thumb.jpg",
+  desc:{vi:"Infographic về triều phục của vua thời Trần: giáng sa bào, mũ quyển vân và giày tích đen. Minh họa nhân vật và dàn trang cho dự án EE.",
+        en:"An infographic on the court dress of a Trần dynasty emperor: the giáng sa bào robe, the quyển vân hat and black tích shoes. Character illustration and layout for the EE project."},
+  alt:{vi:"Nhà vua thời Trần đội mũ quyển vân, minh họa cận nửa người",en:"Trần dynasty emperor wearing the quyển vân hat, bust illustration"},
+  shots:["img/trieu-phuc-full.jpg"]},
+ {id:"hoang-lan",date:"2022-11-09",cats:["illustration"],title:{vi:"Dưới bóng hoàng lan",en:"Dưới bóng hoàng lan"},
+  thumb:"img/hoang-lan-thumb.jpg",
+  desc:{vi:"Minh họa cho series hoạt hình giáo dục chuyển thể truyện ngắn “Dưới bóng hoàng lan” của Thạch Lam: chàng trai về quê thăm bà, bên căn nhà cũ và giàn hoa.",
+        en:"Illustrations for an educational animated series based on Thạch Lam\'s short story “Dưới bóng hoàng lan”: a young man returns to the countryside to see his grandmother, beside the old house and flower trellis."},
+  alt:{vi:"Căn nhà quê dưới bóng cây hoàng lan",en:"Old countryside house under the ylang-ylang tree"},
+  shots:["img/hoang-lan-0.jpg"],link:"https://www.behance.net/gallery/156455335/Dui-bong-hoang-lan-Illustration-for-Animation"},
+ {id:"lucky-money",date:"2022-11-15",cats:["illustration","graphic-design"],title:{vi:"Bao lì xì Quý Mão",en:"Year of the Cat Lucky Money Package"},
+  thumb:"img/lucky-money-thumb.jpg",
+  desc:{vi:"Bộ bao lì xì Tết Quý Mão cho Vietnamese Artists. Cùng khách hàng khảo sát và xây dựng ý tưởng, dùng những nét vẽ mạnh của ngày Tết và các vật phẩm gợi không khí Tết truyền thống, với mong muốn khác biệt và thân thiện môi trường.",
+        en:"A lucky money envelope set for the Year of the Cat, made for Vietnamese Artists. We surveyed and built the idea together, using bold Tet linework and items that evoke traditional Tet, aiming to stand out and respect the environment."},
+  alt:{vi:"Ba mẫu bao lì xì giấy kraft in xanh navy và vàng",en:"Three kraft lucky money envelopes printed in navy and gold"},
+  shots:["img/lucky-money-0.jpg"],link:"https://www.behance.net/gallery/156455807/Year-of-the-Cat-Lucky-Money-Package"},
+ {id:"book-covers",date:"2021-11-20",cats:["graphic-design","illustration"],title:{vi:"Bìa sách mùa thu 2021",en:"Book Covers of Fall 2021"},
+  thumb:"img/book-covers-thumb.jpg",
+  desc:{vi:"Một số bìa sách hoàn thành mùa thu 2021: Trịnh Công Sơn và những câu nói bất hủ, Đội săn của Quốc vương Stakh, Tự giác, Hán Sở tranh hùng. Mỗi cuốn là một cách thể hiện riêng, vẫn giữ giá trị cốt lõi mà sách muốn truyền tải.",
+        en:"A selection of book covers finished in fall 2021: Trịnh Công Sơn và những câu nói bất hủ, King Stakh\'s Wild Hunt, Tự giác and Hán Sở tranh hùng. Each cover finds its own expression while keeping the core of the book."},
+  alt:{vi:"Bìa sách Trịnh Công Sơn và những câu nói bất hủ",en:"Book cover: Trịnh Công Sơn và những câu nói bất hủ"},
+  shots:["img/book-covers-0.jpg","img/book-covers-1.jpg"],link:"https://www.behance.net/gallery/131616121/BOOK-COVERSOF-FALL-2021"},
+ {id:"chu-han",date:"2021-10-20",cats:["graphic-design","illustration"],title:{vi:"Hán Sở tranh hùng – Bìa sách",en:"Legend of Chu and Han – Book Cover"},
+  thumb:"img/chu-han-thumb.jpg",
+  desc:{vi:"Thiết kế bìa tiểu thuyết lịch sử Hán Sở tranh hùng cho Nhà sách Tri Thức Trẻ: chữ thư pháp ánh kim vàng, nhân vật vẽ nét bút mực và mảng loang màu đất.",
+        en:"Cover design for the historical novel Hán Sở tranh hùng (Legend of Chu and Han) for Tri Thuc Tre Publishing: gold-foil calligraphic title, an ink-line portrait and washes of earthy colour."},
+  alt:{vi:"Bìa sách Hán Sở tranh hùng với chữ vàng và chân dung vẽ mực",en:"Hán Sở tranh hùng book cover with gold title and an ink portrait"},
+  shots:["img/chu-han-0.jpg"],link:"https://www.behance.net/gallery/129612703/Legend-of-Chu-and-Han-Book-Ilustration"}
+];
+const CAT={"illustration":"illustration","game-art":"gameart","graphic-design":"graphic"};
+let lang="vi";try{lang=localStorage.getItem("lang")||"vi"}catch(e){}
+const $=s=>document.querySelector(s),main=$("#main");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const t=k=>T[lang][k];
+const sorted=()=>[...WORKS].sort((a,b)=>b.date.localeCompare(a.date));
+const catName=c=>t(CAT[c]);
+
+function grid(list){
+ if(!list.length)return `<p class="empty">${t("empty")}</p>`;
+ return `<ul class="grid">`+list.map(w=>`<li class="card"><a href="#${w.id}"><div class="thumb"><img src="${w.thumb}" alt="${esc(w.alt[lang])}" loading="lazy" width="960" height="1200"></div><h2>${esc(w.title[lang])}</h2><p class="meta">${w.cats.map(catName).join(" · ")} · ${w.date.slice(0,4)}</p></a></li>`).join("")+`</ul>`;
+}
+function render(){
+ const h=(location.hash||"#work").slice(1)||"work";
+ document.documentElement.lang=lang;
+ $("#lang").textContent=lang==="vi"?"EN":"VI";
+ document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+ const proj=WORKS.find(w=>w.id===h);
+ let route=proj?"":h;
+ document.querySelectorAll("nav a[data-r]").forEach(a=>{const on=a.dataset.r===route||(proj&&proj.cats.includes(a.dataset.r)&&false);a.toggleAttribute("aria-current",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+ let title="Tom (灯台)";
+ if(proj){
+  const list=sorted(),i=list.findIndex(w=>w.id===proj.id),p=list[i-1],n=list[i+1];
+  title=proj.title[lang]+" — Tom (灯台)";
+  main.innerHTML=`<a class="back" href="#work">${t("back")}</a>
+  <div class="proj-head"><div><h1>${esc(proj.title[lang])}</h1><ul class="facts"><li>${t("cat")}: ${proj.cats.map(catName).join(", ")}</li><li>${t("year")}: ${proj.date.slice(0,4)}</li></ul></div></div>
+  <div class="shots">${proj.shots.map((s,k)=>`<img src="${s}" alt="${esc(proj.title[lang])} ${k+1}" ${k?'loading="lazy"':""}>`).join("")}</div>
+  ${proj.link?`<p class="onb"><a class="btn" href="${proj.link}" target="_blank" rel="noopener">${t("onB")}</a></p>`:""}
+  <div class="pn"><span>${p?`<a href="#${p.id}">${t("prev")}</a>`:""}</span><span>${n?`<a href="#${n.id}">${t("next")}</a>`:""}</span></div>`;
+ }else if(h==="about"){
+  title=t("about")+" — Tom (灯台)";
+  main.innerHTML=`<div class="about"><div><h1>${t("aboutT")}</h1><p>${t("p1")}</p><p>${t("p2")}</p></div>
+  <div><h3>${t("work")}</h3><ul class="list">${T[lang].workL.map(x=>`<li>${x}</li>`).join("")}</ul><h3>${t("find")}</h3><p>${t("note")}</p><a class="btn" href="https://www.behance.net/tomandthespring" target="_blank" rel="noopener">${t("behance")}</a></div></div>`;
+ }else if(CAT[h]){
+  title=catName(h)+" — Tom (灯台)";
+  main.innerHTML=`<div class="head"><h1>${catName(h)}</h1></div>`+grid(sorted().filter(w=>w.cats.includes(h)));
+ }else{
+  main.innerHTML=`<div class="head"><h1>${t("recent")}</h1><p class="sub">${t("recentSub")}</p></div>`+grid(sorted());
+ }
+ document.title=title;
+}
+$("#lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("lang",lang)}catch(e){}render()});
+addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+render();
+</script>
+</body>
+</html>
